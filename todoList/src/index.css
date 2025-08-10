@@ -1,0 +1,59 @@
+.height {
+  min-height: 80vh;
+  box-shadow: 10px 10px 20px #0000005d;
+}
+
+.input-box {
+  display: flex;
+  justify-content: center;
+}
+
+.input-box button {
+  border: none;
+  color: white;
+  transition: 0.5s;
+  box-shadow: 5px 5px 20px inset #0d0df383, -5px -5px 20px inset #4545457a;
+
+}
+
+.input-box button:hover {
+  transform: scale(0.9);
+  transition: 0.5s;
+}
+
+.input-box input {
+  border: none;
+  box-shadow: 5px 5px 20px inset #edecec45, -5px -5px 20px inset #4545457a;
+}
+.content-box {
+  min-height: 40px;
+  display: flex;
+  justify-content: space-between;
+  border: 2px solid white;
+  border-radius: 5px;
+}
+
+.delete-edit {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.delete-edit button {
+  border-radius: 5px;
+  border: none;
+  background-color: transparent;
+  font-size: 12px;
+
+}
+.btn1 {
+  position: absolute;
+  right: 10px;
+  transition: 0.8s;
+}
+
+.btn1:hover {
+  border: 1px solid red;
+  transform: scale(0.9);
+  transition: 0.8s;
+}
